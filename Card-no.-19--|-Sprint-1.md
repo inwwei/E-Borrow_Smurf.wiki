@@ -5,11 +5,9 @@
 2. เมื่อเชื่อมอินเทอร์เน็ต หรือ เชื่อม VPN เรียบร้อยแล้ว ให้เข้าไปที่หน้า Showlist ได้เลย `http://10.199.66.227/SoftEn2020/Sec02/Smurf/template/showlist.php`
 3. ท่านจะพบหน้าเว็บลักษณะดังภาพด้านล่าง
 
-![](https://scontent.fbkk5-4.fna.fbcdn.net/v/t1.15752-9/86699225_2820709314644991_4216451686056591360_n.jpg?_nc_cat=103&_nc_eui2=AeEyjj8_O9tbH3t8z1g4WbdWISIOxfO4bqSWNymq6aodmiUJm-fYUK4mh8weVmydNwvigjHhZ1HtLhnFXnekcYM8WFocWo3UZl2ECXUuRIQRIw&_nc_ohc=fu5_FunpbUgAX_HsEB8&_nc_ht=scontent.fbkk5-4.fna&oh=e443a653e5d6c854d92619c445caf213&oe=5EC97E0D)
-หมายเลข 1 คือ ผู้ใช้สามารถดูรายการอุปกรณ์ทั้งหมดที่สามารถยืมได้
+![](https://scontent.fbkk5-7.fna.fbcdn.net/v/t1.15752-9/86291431_1334319140102560_1185879692066947072_n.png?_nc_cat=108&_nc_eui2=AeFQVQ01waPpGby6fnl8pRYvChba4d1itifPKQyzFwxp8csj7XqCsvmd68vBA9Y7NZ1AYDLrauyDM14Arkg3bpti2yO49Zc5J-oTkvbkXKUzKQ&_nc_ohc=JHSWW28eOK4AX8LNUdm&_nc_ht=scontent.fbkk5-7.fna&oh=a98c6a0f8d705ba94001bdc70ae05b72&oe=5EB56409)
+หมายเลข 1 คือ ผู้ใช้สามารถค้นหารายการอุปกรณ์ที่ต้องการยืมได้
 
-หมายเลข 2 คือ ผู้ใช้สามารถค้นหารายการอุปกรณ์ที่ต้องการยืมได้
+หมายเลข 2 คือ ผู้ใช้สามารถเลือกแสดงอุปกรณ์ตามสถานะ ว่าง/ไม่ว่าง ได้
 
-หมายเลข 3 คือ ผู้ใช้สามารถเลือกแสดงอุปกรณ์ตามสถานะ ว่าง/ไม่ว่าง ได้
-
-หมายเลข 4 คือ ปุ่มสำหรับยืม
+หมายเลข 3 คือ ปุ่มสำหรับยืม
